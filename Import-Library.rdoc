@@ -1,8 +1,9 @@
-NVMeConsole [Version 2.2.00] (c) Lallasoft Corporation. All rights reserved.
-Make sure you have the latest version
-https://lallasoft.net
+ NVMeConsole [Version 2.2.00] (c) Lallasoft Corporation. All rights reserved. 
+ Make sure you have the latest version 
+ https://lallasoft.net 
 
-> ListDevice
+
+<code>> ListDevice</code>
 
   Device ##  BDF        Vendor name                    Device name                    Driver name
   ---------- ---------- ------------------------------ ------------------------------ ------------------------------
@@ -10,12 +11,12 @@ https://lallasoft.net
   1           19:0.0    VMware                         NVMe SSD Controller            Standard NVM Express Controller
   2           27:0.0    VMware                         NVMe SSD Controller            LallaNVMePin Device
 
-> SelectDevice(2)
+<code>> SelectDevice(2)</code>
  2           27:0.0    VMware                         NVMe SSD Controller            LallaNVMePin Device
 
-> import("dev", ".\lib\nvmedevice.ncs")
+<code>> import("dev", ".\lib\nvmedevice.ncs") </code>   
 
-> CtrlProperty.List
+<code>> CtrlProperty.List</code>
  CAP_l    - 0x140100FF
  CAP_u    - 0x20
  VS       - 0x10000
@@ -50,9 +51,9 @@ https://lallasoft.net
  PMRMSCL  - 0x0
  PMRMSCU  - 0x0
 
-> Controller.Initialization(16, 16, 4, 16)
+<code>> Controller.Initialization(16, 16, 4, 16)</code>
 
-> ListQueue
+<code>> ListQueue</code>
 
   Queue ##   Type       Size       Doorbell
   ---------- ---------- ---------- ----------
