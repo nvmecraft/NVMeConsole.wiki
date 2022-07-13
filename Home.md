@@ -1,3 +1,3 @@
 Welcome to the NVMeConsole wiki!
 
-Using the library
+[Import the library](https://github.com/nvmecraft/NVMeConsole/wiki/Import-Library)
