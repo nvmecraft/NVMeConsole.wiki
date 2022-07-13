@@ -1,4 +1,3 @@
-
 NVMeConsole [Version 2.2.00] (c) Lallasoft Corporation. All rights reserved.
 Make sure you have the latest version
 https://lallasoft.net
@@ -15,6 +14,7 @@ https://lallasoft.net
  2           27:0.0    VMware                         NVMe SSD Controller            LallaNVMePin Device
 
 > import("dev", ".\lib\nvmedevice.ncs")
+
 > CtrlProperty.List
  CAP_l    - 0x140100FF
  CAP_u    - 0x20
