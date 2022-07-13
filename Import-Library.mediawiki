@@ -50,3 +50,22 @@ https://lallasoft.net
  PMRMSCL  - 0x0
  PMRMSCU  - 0x0
 >
+> Controller.Initialization(16, 16, 4, 16)
+>
+> ListQueue
+
+  Queue ##   Type       Size       Doorbell
+  ---------- ---------- ---------- ----------
+  0          Admin SQ   16         11
+  1          IO SQ      16         0
+  2          IO SQ      16         0
+  3          IO SQ      16         0
+  4          IO SQ      16         0
+
+  0          Admin CQ   16         11
+  1          IO CQ      16         0
+  2          IO CQ      16         0
+  3          IO CQ      16         0
+  4          IO CQ      16         0
+
+>
